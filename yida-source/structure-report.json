@@ -1,0 +1,2342 @@
+{
+  "app": "APP_P1H1V27YBP2IY762JYHQ",
+  "baseUrl": "https://iuc1vn.aliwork.com",
+  "exportedAt": "2026-05-08T12:25:40.877Z",
+  "formCount": 28,
+  "forms": [
+    {
+      "name": "主页",
+      "type": "display",
+      "uuid": "FORM-F016FDA0CA2D4334AF1305861FFFAAFD514C",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "ITP - Job Planning Structrual",
+      "type": "process",
+      "uuid": "FORM-4212629B53284E5CB6629BFD442C4612AH1W",
+      "fieldCount": 49,
+      "fields": [
+        {
+          "fieldId": "selectField_lw7r2qd0",
+          "componentName": "SelectField",
+          "label": "监理 Inspector",
+          "required": false
+        },
+        {
+          "fieldId": "serialNumberField_lww1gq0h",
+          "componentName": "SerialNumberField",
+          "label": "QA/QC 序号",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw7omd1g",
+          "componentName": "MultiSelectField",
+          "label": "工件 Component",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw38trj0",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Subgroup Canopy 顶梁分类",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbf",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Subgroup Base 底座分类",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwfu10v0",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Caving Shield 掩护梁",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwfu10v2",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Linkage 连接杆",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mbyz4k6r",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Canopy Side Shield 顶梁侧护板",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mbyz4k6s",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Caving Side Shield 掩护梁侧护板",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mbyz4k6u",
+          "componentName": "MultiSelectField",
+          "label": "ITP - PRS Flipper 支架护帮",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwg8cg51",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Relay Bar 推移杆",
+          "required": false
+        },
+        {
+          "fieldId": "imageField_mbyz4k6z",
+          "componentName": "ImageField",
+          "label": "图片上传",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbj",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Subgroup Leg Cylinder 液压支架立柱",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwg8cg53",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Subgroup Compensation Cylinder 平衡油缸",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwgae1fl",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Base Lift Cylinder 抬底油缸",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwgae1fo",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Advance Cylinder 推进油缸",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw38trje",
+          "componentName": "MultiSelectField",
+          "label": "PL - 原材料 板材 - Raw Material Plate",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw38trjk",
+          "componentName": "MultiSelectField",
+          "label": "F - 原材料锻件 -Raw Material Forging",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbk",
+          "componentName": "MultiSelectField",
+          "label": "B - 原材料大缸 -Raw Material Barrel",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbn",
+          "componentName": "MultiSelectField",
+          "label": "BB - 原材料大缸底- Barrel Base ",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwg8cg56",
+          "componentName": "MultiSelectField",
+          "label": "PS - 原材料活塞- Piston",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwgae1fn",
+          "componentName": "MultiSelectField",
+          "label": "BC - 原材料外缸链接- Barrel Clevis",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbl",
+          "componentName": "MultiSelectField",
+          "label": "MAS - 原材料中缸-Raw Material Barrel",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbm",
+          "componentName": "MultiSelectField",
+          "label": "MIS - 原材料活柱-Raw Material Major Stage",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbp",
+          "componentName": "MultiSelectField",
+          "label": "O - 其他材料 Other",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mbyz4k6v",
+          "componentName": "MultiSelectField",
+          "label": "RM- 原材料 - 板材 Raw Material Plates",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mbyz4k6w",
+          "componentName": "MultiSelectField",
+          "label": "RM- 原材料 - 板材 Raw Material Plates",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbh",
+          "componentName": "MultiSelectField",
+          "label": "MP - 原材料处理板材 - Material Prcoess - Plates",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwg8cg52",
+          "componentName": "MultiSelectField",
+          "label": "MP - 原材料处理 锻件 -  Material Prcoess - Forging",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mbyz4k6x",
+          "componentName": "MultiSelectField",
+          "label": "MP - 原材料处理 铸件 -  Material Prcoess - Casting",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbq",
+          "componentName": "MultiSelectField",
+          "label": "MP - 材料处理 大缸 - Material Process - Barrell",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwg8cg57",
+          "componentName": "MultiSelectField",
+          "label": "MP - 外缸接头 Barrel Clevis",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbr",
+          "componentName": "MultiSelectField",
+          "label": "MP - 进液管 Stack pipe and POCV",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwgae1fm",
+          "componentName": "MultiSelectField",
+          "label": "MP - 外缸底 Barrel Base",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw7omd1d",
+          "componentName": "MultiSelectField",
+          "label": "PA - 焊前组装 Pre weld assembly ",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwfu10v1",
+          "componentName": "MultiSelectField",
+          "label": "PA -  掩护梁 焊前组装 Pre weld assembly Caving Shield",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw7r2qd2",
+          "componentName": "MultiSelectField",
+          "label": "W1 - 焊接程序 1  Welding process 1",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw8yhfzb",
+          "componentName": "MultiSelectField",
+          "label": "W2- 焊接程序 2  Welding process 2",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw8yhfzc",
+          "componentName": "MultiSelectField",
+          "label": "W3- 焊接程序 3 Welding process 3",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw8yhfzd",
+          "componentName": "MultiSelectField",
+          "label": "W4- 焊接程序 4 Welding process 4",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw8yhfze",
+          "componentName": "MultiSelectField",
+          "label": "W5- 焊接程序 5 Welding process 5",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwg8cg58",
+          "componentName": "MultiSelectField",
+          "label": "WB- 焊接外缸 Welding process Barrel",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwhs0umx",
+          "componentName": "MultiSelectField",
+          "label": "NDT - 无损检测",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwhs0umy",
+          "componentName": "MultiSelectField",
+          "label": "SR 应力消除 Stress relief",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mbyz4k6t",
+          "componentName": "MultiSelectField",
+          "label": "Bracket Mounting Locations 阀架安装位置",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwhs0umz",
+          "componentName": "MultiSelectField",
+          "label": "MS -加工环节 Machining and Bracket Making",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwhs0un1",
+          "componentName": "MultiSelectField",
+          "label": "BL 喷砂 Blasting",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwhs0un2",
+          "componentName": "MultiSelectField",
+          "label": "PT 喷漆 Painting",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_lw7t9opt",
+          "componentName": "TextareaField",
+          "label": "详情",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "ITP - Job Planning Cylinder - 油缸",
+      "type": "process",
+      "uuid": "FORM-3E487B9448A54F6BB84333681077A00CFU97",
+      "fieldCount": 49,
+      "fields": [
+        {
+          "fieldId": "selectField_lw7r2qd0",
+          "componentName": "SelectField",
+          "label": "监理 Inspector",
+          "required": false
+        },
+        {
+          "fieldId": "serialNumberField_lww1mc06",
+          "componentName": "SerialNumberField",
+          "label": "QA/QC 序号",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw7omd1g",
+          "componentName": "MultiSelectField",
+          "label": "工件 Component",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbj",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Leg Cylinder 液压支架立柱",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvlpnal",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Compensation Cylinder 平衡油缸",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwgae1fl",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Base Lift Cylinder 抬底油缸",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwgae1fo",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Advance Cylinder 推进油缸",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mc0fr1y0",
+          "componentName": "MultiSelectField",
+          "label": "ITP -Primary Flipper Cylinder 一级互帮油缸",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mc0fr1y2",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Secondary Flipper Cylinder 二级互帮油缸",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mc0fr1y3",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Side Shield Cylinders - 侧护板油缸",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mc0fr1y4",
+          "componentName": "MultiSelectField",
+          "label": "ITP - Anti Topple Cylinders - 防倒油缸",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbk",
+          "componentName": "MultiSelectField",
+          "label": "B - 原材料大缸 -Raw Material Barrel",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbn",
+          "componentName": "MultiSelectField",
+          "label": "BB - 原材料大缸底- Raw Material Barrel Base",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvmu0hj",
+          "componentName": "MultiSelectField",
+          "label": "BB Cyl - 原材料缸底 油缸- Raw Material Barrel Base Cylinder",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwulno6h",
+          "componentName": "MultiSelectField",
+          "label": "MAS -原材料中缸- Raw Material Major Stage\n",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwg8cg56",
+          "componentName": "MultiSelectField",
+          "label": "PS - 原材料活塞- Piston",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvmu0hi",
+          "componentName": "MultiSelectField",
+          "label": "R - 原材料活塞杆- Rod",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbm",
+          "componentName": "MultiSelectField",
+          "label": "MIS - 原材料活柱-Raw Material Minor Stage",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbp",
+          "componentName": "MultiSelectField",
+          "label": "O - 其他材料 Other",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lweuklbq",
+          "componentName": "MultiSelectField",
+          "label": "MP/B- 材料处理 大缸 - Material Process - Barrell",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwulno6m",
+          "componentName": "MultiSelectField",
+          "label": "MP/MAS - 材料处理 中缸 - Material Process - Major Stage",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwviw8gl",
+          "componentName": "MultiSelectField",
+          "label": "MP/POCV- 材料处理 进液管POCV - Material Process - POCV and Stack Pipe",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwulno6r",
+          "componentName": "MultiSelectField",
+          "label": "MP/MIS - 材料处理 活柱· - Material Process - Ｍinor Stage",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwulno6s",
+          "componentName": "MultiSelectField",
+          "label": "MP/GN - 材料处理 缸盖· - Material Process -　Gland Nut",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvmu0hs",
+          "componentName": "MultiSelectField",
+          "label": "MP/GN Cyl - 材料处理 缸盖 油缸· - Material Process -　Gland Nut Cylinder",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvmu0hm",
+          "componentName": "MultiSelectField",
+          "label": "MP/R Cyl- 材料处理 杆  - Material Process - Rod",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvmu0hr",
+          "componentName": "MultiSelectField",
+          "label": "MP/R BL - 材料处理 杆  - Material Process - Rod advance and base lift",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvmu0hn",
+          "componentName": "MultiSelectField",
+          "label": "MP/P Cyl- 材料处理 活塞- Material Process - Piston",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mc0fr1y1",
+          "componentName": "MultiSelectField",
+          "label": "MP/P 材料处理 外缸连接头  Material Process Barrel Celvis ",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwgae1fm",
+          "componentName": "MultiSelectField",
+          "label": "MP - 外缸底 Barrel Base",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwg8cg57",
+          "componentName": "MultiSelectField",
+          "label": "MP - 外缸接头 Barrel Clevis",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvmu0ht",
+          "componentName": "MultiSelectField",
+          "label": "MP - 多通块 Material Process Manifold",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw7r2qd2",
+          "componentName": "MultiSelectField",
+          "label": "BW  - 大缸焊接  - Barrel Welding",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwulno6o",
+          "componentName": "MultiSelectField",
+          "label": "MASW  - 中缸焊接  - Major Stage Welding",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw8yhfzb",
+          "componentName": "MultiSelectField",
+          "label": "NDT/B - 大缸NDT-Barrell NDT",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwulno6p",
+          "componentName": "MultiSelectField",
+          "label": "NDT/MAS - 中缸NDT-Major Stage NDT",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwhs0umx",
+          "componentName": "MultiSelectField",
+          "label": "NDT - 无损检测",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwulno6k",
+          "componentName": "MultiSelectField",
+          "label": "FM/B- 最终加工大缸 - Final Machining - Barrell",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvmu0hk",
+          "componentName": "MultiSelectField",
+          "label": "FM/B Cyl - 最终加工外缸 - Final Machining - Barrell Cylinders",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvmu0hq",
+          "componentName": "MultiSelectField",
+          "label": "FM/BL B - 最终加工抬底外缸 - Final Machining - Barrell Base Lift",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwulno6q",
+          "componentName": "MultiSelectField",
+          "label": "FM/MAS - 最终加工中缸 - Final Machining - Major Stage",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwulno6t",
+          "componentName": "MultiSelectField",
+          "label": "AS/BV - 底阀安装　Blipper Valve Assembly\n",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwulno6u",
+          "componentName": "MultiSelectField",
+          "label": "AS/L- 支架安装 Assembly Leg",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvmu0ho",
+          "componentName": "MultiSelectField",
+          "label": "AS/Cyl- 油缸安装 Assembly Cylinders",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwulno6v",
+          "componentName": "MultiSelectField",
+          "label": "HFT/L - 功能测试 立柱　Function test -Leg",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwvmu0hp",
+          "componentName": "MultiSelectField",
+          "label": "HFT/Cyl- 功能测试 油缸　Function test -Cyl",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwhs0un1",
+          "componentName": "MultiSelectField",
+          "label": "BL 喷砂 Blasting",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwhs0un2",
+          "componentName": "MultiSelectField",
+          "label": "PT 喷漆 Painting",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_lw7t9opt",
+          "componentName": "TextareaField",
+          "label": "详情",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "工作记录表 结构 - Job Log Structrual",
+      "type": "process",
+      "uuid": "FORM-41E863203E844DF08581B878520CE1F55MQG",
+      "fieldCount": 41,
+      "fields": [
+        {
+          "fieldId": "associationFormField_lww2m48b",
+          "componentName": "AssociationFormField",
+          "label": "QA/QC号",
+          "required": false,
+          "assoc": {
+            "targetFormUuid": "FORM-4212629B53284E5CB6629BFD442C4612AH1W",
+            "targetFormTitle": "ITP - Job Planning Structrual",
+            "targetAppType": "APP_P1H1V27YBP2IY762JYHQ",
+            "targetAppName": "Aquilla PRS QC ",
+            "mainFieldLabel": "QA/QC 序号"
+          }
+        },
+        {
+          "fieldId": "textField_lww4o57z",
+          "componentName": "TextField",
+          "label": "QA/QC号",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_lw8ghtdb",
+          "componentName": "TextareaField",
+          "label": "ITP 描述 Description",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_lw313rt8",
+          "componentName": "SelectField",
+          "label": "监理 Inspector/Auditor",
+          "required": false
+        },
+        {
+          "fieldId": "dateField_lw31ztq8",
+          "componentName": "DateField",
+          "label": "检测时间 Inspection Commence",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lw8fwxer",
+          "componentName": "TextField",
+          "label": "公件号 Part #",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_mfsc3iqf",
+          "componentName": "MultiSelectField",
+          "label": "组装编号（Assembly ID）",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lw8fwxes",
+          "componentName": "TextField",
+          "label": "组装编号 Assembly ID",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwr65zju",
+          "componentName": "MultiSelectField",
+          "label": "Nepean Longwall审查后复审 Review after NL inspection",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_m7bae0zh",
+          "componentName": "RadioField",
+          "label": "是否是焊接过程检查",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_lw31ztqo",
+          "componentName": "SelectField",
+          "label": "车间 Workshop",
+          "required": true
+        },
+        {
+          "fieldId": "multiSelectField_lw33d6ep",
+          "componentName": "MultiSelectField",
+          "label": "工件 Component",
+          "required": true
+        },
+        {
+          "fieldId": "textareaField_lw33d6eq",
+          "componentName": "TextareaField",
+          "label": "检测叙述 Inspection Description",
+          "required": true
+        },
+        {
+          "fieldId": "textareaField_mfxhghv0",
+          "componentName": "TextareaField",
+          "label": "检测叙述 翻译后",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_lw33d6er",
+          "componentName": "TextareaField",
+          "label": "建议 Recommendation",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_mfxhghv1",
+          "componentName": "TextareaField",
+          "label": "建议 翻译后",
+          "required": false
+        },
+        {
+          "fieldId": "imageField_lw33d6ew",
+          "componentName": "ImageField",
+          "label": "图片1 Image 1",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_lw33d6f1",
+          "componentName": "RadioField",
+          "label": "结果",
+          "required": true
+        },
+        {
+          "fieldId": "radioField_lw38onda",
+          "componentName": "RadioField",
+          "label": "审批状态",
+          "required": true
+        },
+        {
+          "fieldId": "radioField_lw951yr8",
+          "componentName": "RadioField",
+          "label": "整改结果  Rectification Results",
+          "required": true
+        },
+        {
+          "fieldId": "textField_m7bcx3m3",
+          "componentName": "TextField",
+          "label": "1",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mb",
+          "componentName": "TextField",
+          "label": "2",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mc",
+          "componentName": "TextField",
+          "label": "3",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3md",
+          "componentName": "TextField",
+          "label": "4",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3me",
+          "componentName": "TextField",
+          "label": "5",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3n3",
+          "componentName": "TextField",
+          "label": "6",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mf",
+          "componentName": "TextField",
+          "label": "7",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mg",
+          "componentName": "TextField",
+          "label": "8",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mi",
+          "componentName": "TextField",
+          "label": "9",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mk",
+          "componentName": "TextField",
+          "label": "10",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mm",
+          "componentName": "TextField",
+          "label": "11",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mo",
+          "componentName": "TextField",
+          "label": "12",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mq",
+          "componentName": "TextField",
+          "label": "13",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mt",
+          "componentName": "TextField",
+          "label": "14",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mv",
+          "componentName": "TextField",
+          "label": "15",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mx",
+          "componentName": "TextField",
+          "label": "16",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mz",
+          "componentName": "TextField",
+          "label": "17",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3n1",
+          "componentName": "TextField",
+          "label": "18",
+          "required": false
+        },
+        {
+          "fieldId": "imageField_mfs8zanu",
+          "componentName": "ImageField",
+          "label": "图片1 Image 1 OSS",
+          "required": false
+        },
+        {
+          "fieldId": "tableField_mfsc3iqg",
+          "componentName": "TableField",
+          "label": "组装编号子表",
+          "required": false
+        },
+        {
+          "fieldId": "textField_mfsc3iqh",
+          "componentName": "TextField",
+          "label": "组件编号",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "工作记录表 油缸 - Job Log Cylinder",
+      "type": "process",
+      "uuid": "FORM-5A16C94269B142AB9C5D374A99A4631EHRQ6",
+      "fieldCount": 37,
+      "fields": [
+        {
+          "fieldId": "associationFormField_lww2xvou",
+          "componentName": "AssociationFormField",
+          "label": "QA/QC 号",
+          "required": false,
+          "assoc": {
+            "targetFormUuid": "FORM-3E487B9448A54F6BB84333681077A00CFU97",
+            "targetFormTitle": "ITP - Job Planning Cylinder - 油缸",
+            "targetAppType": "APP_P1H1V27YBP2IY762JYHQ",
+            "targetAppName": "Aquilla PRS QC ",
+            "mainFieldLabel": "QA/QC 序号"
+          }
+        },
+        {
+          "fieldId": "textField_lww4tfk1",
+          "componentName": "TextField",
+          "label": "QA/QC 号",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_lw8ghtdb",
+          "componentName": "TextareaField",
+          "label": "ITP 描述 Description",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_lw313rt8",
+          "componentName": "SelectField",
+          "label": "监理 Inspector/Auditor",
+          "required": false
+        },
+        {
+          "fieldId": "dateField_lw31ztq8",
+          "componentName": "DateField",
+          "label": "检测时间 Inspection Commence",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lw8fwxer",
+          "componentName": "TextField",
+          "label": "公件号 Part #",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lw8fwxes",
+          "componentName": "TextField",
+          "label": "其他跟踪号 请注明 Other Traceability #",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwr65zju",
+          "componentName": "MultiSelectField",
+          "label": "Nepean Longwall审查后复审 Review after NL inspection",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_lw31ztqo",
+          "componentName": "SelectField",
+          "label": "车间 Workshop",
+          "required": true
+        },
+        {
+          "fieldId": "multiSelectField_lw33d6ep",
+          "componentName": "MultiSelectField",
+          "label": "工件 Component",
+          "required": true
+        },
+        {
+          "fieldId": "textareaField_lw33d6eq",
+          "componentName": "TextareaField",
+          "label": "检测叙述 Inspection Description",
+          "required": true
+        },
+        {
+          "fieldId": "textareaField_mfxhghv0",
+          "componentName": "TextareaField",
+          "label": "检测叙述 翻译后",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_lw33d6er",
+          "componentName": "TextareaField",
+          "label": "建议 Recommendation",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_mfxhghv1",
+          "componentName": "TextareaField",
+          "label": "建议 翻译后",
+          "required": false
+        },
+        {
+          "fieldId": "imageField_lw33d6ew",
+          "componentName": "ImageField",
+          "label": "图片1 Image 1",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_lw33d6f1",
+          "componentName": "RadioField",
+          "label": "结果",
+          "required": true
+        },
+        {
+          "fieldId": "radioField_lw38onda",
+          "componentName": "RadioField",
+          "label": "审批状态",
+          "required": true
+        },
+        {
+          "fieldId": "radioField_lw951yr8",
+          "componentName": "RadioField",
+          "label": "整改结果  Rectification Results",
+          "required": true
+        },
+        {
+          "fieldId": "textField_m7bcx3m3",
+          "componentName": "TextField",
+          "label": "1",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mb",
+          "componentName": "TextField",
+          "label": "2",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mc",
+          "componentName": "TextField",
+          "label": "3",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3md",
+          "componentName": "TextField",
+          "label": "4",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3me",
+          "componentName": "TextField",
+          "label": "5",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3n3",
+          "componentName": "TextField",
+          "label": "6",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mf",
+          "componentName": "TextField",
+          "label": "7",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mg",
+          "componentName": "TextField",
+          "label": "8",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mi",
+          "componentName": "TextField",
+          "label": "9",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mk",
+          "componentName": "TextField",
+          "label": "10",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mm",
+          "componentName": "TextField",
+          "label": "11",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mo",
+          "componentName": "TextField",
+          "label": "12",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mq",
+          "componentName": "TextField",
+          "label": "13",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mt",
+          "componentName": "TextField",
+          "label": "14",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mv",
+          "componentName": "TextField",
+          "label": "15",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mx",
+          "componentName": "TextField",
+          "label": "16",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mz",
+          "componentName": "TextField",
+          "label": "17",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3n1",
+          "componentName": "TextField",
+          "label": "18",
+          "required": false
+        },
+        {
+          "fieldId": "imageField_mfs6rivy",
+          "componentName": "ImageField",
+          "label": "图片1（Image1 OSS）",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "合并表 结构 Combine Table Structrual",
+      "type": "manage",
+      "uuid": "FORM-2B79431C1A1845079A1C60943D7DE47DDIM1",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "合并表 油缸 Combined summary Cylinder",
+      "type": "view",
+      "uuid": "FORM-21174B2F8599454394C9C79347F3D0EDBI0J",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "项目监理",
+      "type": "receipt",
+      "uuid": "FORM-3601FB0E82F94F97B29B742F9239F752LEZ7",
+      "fieldCount": 3,
+      "fields": [
+        {
+          "fieldId": "textField_lw31wy10",
+          "componentName": "TextField",
+          "label": "监理ID",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lw31eqia",
+          "componentName": "TextField",
+          "label": "姓名",
+          "required": true
+        },
+        {
+          "fieldId": "textField_lw31eqib",
+          "componentName": "TextField",
+          "label": "姓名缩写",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "车间",
+      "type": "receipt",
+      "uuid": "FORM-6E7C58E7A3924421B5065EC883CE0940JVCF",
+      "fieldCount": 3,
+      "fields": [
+        {
+          "fieldId": "textField_lw32h5dg",
+          "componentName": "TextField",
+          "label": "车间ID",
+          "required": true
+        },
+        {
+          "fieldId": "numberField_lw32h5di",
+          "componentName": "NumberField",
+          "label": "车间编号",
+          "required": true
+        },
+        {
+          "fieldId": "textField_lw32h5dh",
+          "componentName": "TextField",
+          "label": "车间名称",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "组件",
+      "type": "receipt",
+      "uuid": "FORM-9056B2F724B840189AEDAA7E5C627CBEN46T",
+      "fieldCount": 3,
+      "fields": [
+        {
+          "fieldId": "textField_lw32n6ei",
+          "componentName": "TextField",
+          "label": "组件ID",
+          "required": true
+        },
+        {
+          "fieldId": "numberField_lw32n6ej",
+          "componentName": "NumberField",
+          "label": "组件编号",
+          "required": true
+        },
+        {
+          "fieldId": "textField_lw32n6ek",
+          "componentName": "TextField",
+          "label": "组件名称",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "车间组件联动",
+      "type": "receipt",
+      "uuid": "FORM-F74EA2FB898D49E7A433DA8217FC7B2CX69C",
+      "fieldCount": 2,
+      "fields": [
+        {
+          "fieldId": "selectField_lw32qia3",
+          "componentName": "SelectField",
+          "label": "车间",
+          "required": true
+        },
+        {
+          "fieldId": "multiSelectField_lw32qia4",
+          "componentName": "MultiSelectField",
+          "label": "关联组件",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "结构明细表纵列",
+      "type": "receipt",
+      "uuid": "FORM-5E7DCFD1A7714653AB83C006D921ECCFV4BV",
+      "fieldCount": 14,
+      "fields": [
+        {
+          "fieldId": "textField_lww4o57z",
+          "componentName": "TextField",
+          "label": "QA/QC号",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lw8fwxer",
+          "componentName": "TextField",
+          "label": "公件号 Part #",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_lw8ghtdb",
+          "componentName": "TextareaField",
+          "label": "ITP 描述 Description",
+          "required": false
+        },
+        {
+          "fieldId": "dateField_lw31ztq8",
+          "componentName": "DateField",
+          "label": "检测时间 Inspection Commence",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_mfscdwi6",
+          "componentName": "RadioField",
+          "label": "组装编号（Assembly ID）",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_lw31ztqo",
+          "componentName": "SelectField",
+          "label": "车间 Workshop",
+          "required": true
+        },
+        {
+          "fieldId": "textareaField_lw33d6eq",
+          "componentName": "TextareaField",
+          "label": "检测叙述 Inspection Description",
+          "required": true
+        },
+        {
+          "fieldId": "textareaField_mfxhghv0",
+          "componentName": "TextareaField",
+          "label": "检测叙述 翻译后",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_mfxhghv1",
+          "componentName": "TextareaField",
+          "label": "建议 翻译后",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw33d6ep",
+          "componentName": "MultiSelectField",
+          "label": "工件 Component",
+          "required": true
+        },
+        {
+          "fieldId": "radioField_lw33d6f1",
+          "componentName": "RadioField",
+          "label": "结果",
+          "required": true
+        },
+        {
+          "fieldId": "imageField_mfs8zanu",
+          "componentName": "ImageField",
+          "label": "图片1 Image 1 OSS",
+          "required": false
+        },
+        {
+          "fieldId": "imageField_lw33d6ew",
+          "componentName": "ImageField",
+          "label": "图片1 Image 1",
+          "required": false
+        },
+        {
+          "fieldId": "textField_mg4nyzep",
+          "componentName": "TextField",
+          "label": "源表单formInstId",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "Job Log Structrual",
+      "type": "display",
+      "uuid": "FORM-EC96C84FA2544A78931664A8D8722FDED9JY",
+      "fieldCount": 5,
+      "fields": [
+        {
+          "fieldId": "radioField_mfscdwi6",
+          "componentName": "TextField",
+          "label": "Assembly ID",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw33d6ep",
+          "componentName": "SelectField",
+          "label": "Component",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_lw31ztqo",
+          "componentName": "SelectField",
+          "label": "Workshop",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_lw33d6f1",
+          "componentName": "SelectField",
+          "label": "Results",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lww4o57z",
+          "componentName": "SelectField",
+          "label": "QA/QC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "Job Log Cylinder",
+      "type": "display",
+      "uuid": "FORM-64EFCF8BF23D4D26823DE6BB2421B00E5DKH",
+      "fieldCount": 5,
+      "fields": [
+        {
+          "fieldId": "textField_lw8fwxer",
+          "componentName": "TextField",
+          "label": "Assembly ID",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw33d6ep",
+          "componentName": "SelectField",
+          "label": "Component",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_lw31ztqo",
+          "componentName": "SelectField",
+          "label": "Workshop",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_lw33d6f1",
+          "componentName": "SelectField",
+          "label": "Results",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lww4tfk1",
+          "componentName": "SelectField",
+          "label": "QA/QC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "Punch List Cylinder",
+      "type": "view",
+      "uuid": "FORM-1E072C2DE9D24E75BE681DBC16F6FB90DMY8",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "Punch List Structural",
+      "type": "view",
+      "uuid": "FORM-378B752C646D41508F3E798B4BF7E619GAS3",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "焊接过程检查_Cylinder -管理2",
+      "type": "view",
+      "uuid": "FORM-9FA10FFBC150419BBF6DD54498D820C1W2N5",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "未命名报表",
+      "type": "report",
+      "uuid": "REPORT-N8966K91Z0ETDXIX75VAM5CHU2CW2MCWQ6Y7ME",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "未命名流程表单",
+      "type": "process",
+      "uuid": "FORM-7A73690221B14CA4BFF3684B6962B51EDPZ1",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "SnapShot",
+      "type": "datav",
+      "uuid": "DATAV-9PB66IB1FX0XYTA5DOWCN8DJYK2D2AE4J9YCM3",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "工作记录表 油缸 - Job Log Cylinder_复制测试",
+      "type": "process",
+      "uuid": "FORM-A3C9FAEE18E540AE9A288117BF00FA68N83T",
+      "fieldCount": 35,
+      "fields": [
+        {
+          "fieldId": "associationFormField_lww2xvou",
+          "componentName": "AssociationFormField",
+          "label": "QA/QC 号",
+          "required": false,
+          "assoc": {
+            "targetFormUuid": "FORM-3E487B9448A54F6BB84333681077A00CFU97",
+            "targetFormTitle": "ITP - Job Planning Cylinder - 油缸",
+            "targetAppType": "APP_P1H1V27YBP2IY762JYHQ",
+            "targetAppName": "Aquilla PRS QC ",
+            "mainFieldLabel": "QA/QC 序号"
+          }
+        },
+        {
+          "fieldId": "textField_lww4tfk1",
+          "componentName": "TextField",
+          "label": "QA/QC 号",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_lw8ghtdb",
+          "componentName": "TextareaField",
+          "label": "ITP 描述 Description",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_lw313rt8",
+          "componentName": "SelectField",
+          "label": "监理 Inspector/Auditor",
+          "required": false
+        },
+        {
+          "fieldId": "dateField_lw31ztq8",
+          "componentName": "DateField",
+          "label": "检测时间 Inspection Commence",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lw8fwxer",
+          "componentName": "TextField",
+          "label": "公件号 Part #",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lw8fwxes",
+          "componentName": "TextField",
+          "label": "其他跟踪号 请注明 Other Traceability #",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwr65zju",
+          "componentName": "MultiSelectField",
+          "label": "Nepean Longwall审查后复审 Review after NL inspection",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_lw31ztqo",
+          "componentName": "SelectField",
+          "label": "车间 Workshop",
+          "required": true
+        },
+        {
+          "fieldId": "multiSelectField_lw33d6ep",
+          "componentName": "MultiSelectField",
+          "label": "工件 Component",
+          "required": true
+        },
+        {
+          "fieldId": "textareaField_lw33d6eq",
+          "componentName": "TextareaField",
+          "label": "检测叙述 Inspection Description",
+          "required": true
+        },
+        {
+          "fieldId": "textareaField_lw33d6er",
+          "componentName": "TextareaField",
+          "label": "建议 Recommendation",
+          "required": false
+        },
+        {
+          "fieldId": "imageField_lw33d6ew",
+          "componentName": "ImageField",
+          "label": "图片1 Image 1",
+          "required": false
+        },
+        {
+          "fieldId": "imageField_mf1w2gvv",
+          "componentName": "ImageField",
+          "label": "图片1 Image2",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_lw33d6f1",
+          "componentName": "RadioField",
+          "label": "结果",
+          "required": true
+        },
+        {
+          "fieldId": "radioField_lw38onda",
+          "componentName": "RadioField",
+          "label": "审批状态",
+          "required": true
+        },
+        {
+          "fieldId": "radioField_lw951yr8",
+          "componentName": "RadioField",
+          "label": "整改结果  Rectification Results",
+          "required": true
+        },
+        {
+          "fieldId": "textField_m7bcx3m3",
+          "componentName": "TextField",
+          "label": "1",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mb",
+          "componentName": "TextField",
+          "label": "2",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mc",
+          "componentName": "TextField",
+          "label": "3",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3md",
+          "componentName": "TextField",
+          "label": "4",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3me",
+          "componentName": "TextField",
+          "label": "5",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3n3",
+          "componentName": "TextField",
+          "label": "6",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mf",
+          "componentName": "TextField",
+          "label": "7",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mg",
+          "componentName": "TextField",
+          "label": "8",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mi",
+          "componentName": "TextField",
+          "label": "9",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mk",
+          "componentName": "TextField",
+          "label": "10",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mm",
+          "componentName": "TextField",
+          "label": "11",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mo",
+          "componentName": "TextField",
+          "label": "12",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mq",
+          "componentName": "TextField",
+          "label": "13",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mt",
+          "componentName": "TextField",
+          "label": "14",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mv",
+          "componentName": "TextField",
+          "label": "15",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mx",
+          "componentName": "TextField",
+          "label": "16",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mz",
+          "componentName": "TextField",
+          "label": "17",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3n1",
+          "componentName": "TextField",
+          "label": "18",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "Structrual 结构 焊接过程检查-",
+      "type": "view",
+      "uuid": "FORM-A3617399E05C4C2AB6202D67865AD8E8HARF",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "焊接过程检查_Cylinder",
+      "type": "receipt",
+      "uuid": "FORM-22BD6FBD40D04AEEA89204530D3FA9985408",
+      "fieldCount": 20,
+      "fields": [
+        {
+          "fieldId": "selectField_lmoac3lt",
+          "componentName": "SelectField",
+          "label": "设备名称 Welding Machine ",
+          "required": true
+        },
+        {
+          "fieldId": "textField_lmoac3lu",
+          "componentName": "TextField",
+          "label": "设备编号 Equipment #",
+          "required": false
+        },
+        {
+          "fieldId": "dateField_lmoac3lw",
+          "componentName": "DateField",
+          "label": "巡检日期 Supervision Date",
+          "required": false
+        },
+        {
+          "fieldId": "employeeField_lmoac3lx",
+          "componentName": "EmployeeField",
+          "label": "巡检人员 Inspector",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_m3npo4oo",
+          "componentName": "SelectField",
+          "label": "WPS",
+          "required": true
+        },
+        {
+          "fieldId": "tableField_m3npo4on",
+          "componentName": "TableField",
+          "label": "WPS B70F6",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_m3npo4oj",
+          "componentName": "SelectField",
+          "label": "检查项  inspection item",
+          "required": true
+        },
+        {
+          "fieldId": "textField_m3npo4ok",
+          "componentName": "TextField",
+          "label": "Actual Reading 实测值",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_m3npo4ol",
+          "componentName": "RadioField",
+          "label": "结果 Results ",
+          "required": true
+        },
+        {
+          "fieldId": "imageField_m3npo4om",
+          "componentName": "ImageField",
+          "label": "图片上传",
+          "required": false
+        },
+        {
+          "fieldId": "tableField_m3npo4p2",
+          "componentName": "TableField",
+          "label": "WPS 37Z Leg Barrel (大缸)",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_m3npo4oy",
+          "componentName": "SelectField",
+          "label": "检查项  inspection item",
+          "required": true
+        },
+        {
+          "fieldId": "textField_m3npo4oz",
+          "componentName": "TextField",
+          "label": "Actual Reading 实测值",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_m3npo4p0",
+          "componentName": "RadioField",
+          "label": "结果 Results ",
+          "required": true
+        },
+        {
+          "fieldId": "imageField_m3npo4p1",
+          "componentName": "ImageField",
+          "label": "图片上传",
+          "required": false
+        },
+        {
+          "fieldId": "tableField_m3qqa9uo",
+          "componentName": "TableField",
+          "label": "WPS 83Z Major Stage (中缸)",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_m3qqa9uk",
+          "componentName": "SelectField",
+          "label": "检查项  inspection item",
+          "required": true
+        },
+        {
+          "fieldId": "textField_m3qqa9ul",
+          "componentName": "TextField",
+          "label": "Actual Reading 实测值",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_m3qqa9um",
+          "componentName": "RadioField",
+          "label": "结果 Results ",
+          "required": true
+        },
+        {
+          "fieldId": "imageField_m3qqa9un",
+          "componentName": "ImageField",
+          "label": "图片上传",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "Cylinder -油缸 焊接过程检查",
+      "type": "view",
+      "uuid": "FORM-D9E66B857B3043C09D8DCA4381628EABY3CC",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "焊接过程检查 - Structrual",
+      "type": "receipt",
+      "uuid": "FORM-F0BDFD12547E4A6A8D1708E3092AD7C04OKO",
+      "fieldCount": 32,
+      "fields": [
+        {
+          "fieldId": "selectField_lmoac3lt",
+          "componentName": "SelectField",
+          "label": "设备名称 Welding Machine ",
+          "required": true
+        },
+        {
+          "fieldId": "textField_lmoac3lu",
+          "componentName": "TextField",
+          "label": "设备编号 Equipment #",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7y6mgoc",
+          "componentName": "TextField",
+          "label": "QC号",
+          "required": false
+        },
+        {
+          "fieldId": "dateField_lmoac3lw",
+          "componentName": "DateField",
+          "label": "巡检日期 Supervision Date",
+          "required": false
+        },
+        {
+          "fieldId": "employeeField_lmoac3lx",
+          "componentName": "EmployeeField",
+          "label": "巡检人员 Inspector",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_m3npo4oo",
+          "componentName": "SelectField",
+          "label": "WPS",
+          "required": true
+        },
+        {
+          "fieldId": "radioField_m7boq2ve",
+          "componentName": "RadioField",
+          "label": "是否使用多个焊机",
+          "required": false
+        },
+        {
+          "fieldId": "tableField_m3npo4on",
+          "componentName": "TableField",
+          "label": "手动打底焊 巡检明细 835(1)  Manual Root Run",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_m3npo4oj",
+          "componentName": "SelectField",
+          "label": "检查项  inspection item",
+          "required": true
+        },
+        {
+          "fieldId": "textField_m3npo4ok",
+          "componentName": "TextField",
+          "label": "Actual Reading 实测值",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_m3npo4ol",
+          "componentName": "RadioField",
+          "label": "结果 Results ",
+          "required": true
+        },
+        {
+          "fieldId": "imageField_m3npo4om",
+          "componentName": "ImageField",
+          "label": "图片上传",
+          "required": false
+        },
+        {
+          "fieldId": "tableField_m3npo4p2",
+          "componentName": "TableField",
+          "label": "手动对焊 巡检明细 B80P2 Manual Butt Weld",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_m3npo4oy",
+          "componentName": "SelectField",
+          "label": "检查项  inspection item",
+          "required": true
+        },
+        {
+          "fieldId": "textField_m3npo4oz",
+          "componentName": "TextField",
+          "label": "Actual Reading 实测值",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_m3npo4p0",
+          "componentName": "RadioField",
+          "label": "结果 Results ",
+          "required": true
+        },
+        {
+          "fieldId": "imageField_m3npo4p1",
+          "componentName": "ImageField",
+          "label": "图片上传",
+          "required": false
+        },
+        {
+          "fieldId": "tableField_m3npo4pc",
+          "componentName": "TableField",
+          "label": "自动对焊 巡检明细 B80F6 Robotic Butt Weld",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_m3npo4p8",
+          "componentName": "SelectField",
+          "label": "检查项  inspection item",
+          "required": true
+        },
+        {
+          "fieldId": "textField_m3npo4p9",
+          "componentName": "TextField",
+          "label": "Actual Reading 实测值",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_m3npo4pa",
+          "componentName": "RadioField",
+          "label": "结果 Results ",
+          "required": true
+        },
+        {
+          "fieldId": "imageField_m3npo4pb",
+          "componentName": "ImageField",
+          "label": "图片上传",
+          "required": false
+        },
+        {
+          "fieldId": "tableField_m3npo4ox",
+          "componentName": "TableField",
+          "label": "自动角焊 巡检明细 F80F6 Robotic Fillet Weld ",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_m3npo4ot",
+          "componentName": "SelectField",
+          "label": "检查项  inspection item",
+          "required": true
+        },
+        {
+          "fieldId": "textField_m3npo4ou",
+          "componentName": "TextField",
+          "label": "Actual Reading 实测值",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_m3npo4ov",
+          "componentName": "RadioField",
+          "label": "结果 Results ",
+          "required": true
+        },
+        {
+          "fieldId": "imageField_m3npo4ow",
+          "componentName": "ImageField",
+          "label": "图片上传",
+          "required": false
+        },
+        {
+          "fieldId": "tableField_m3npo4p7",
+          "componentName": "TableField",
+          "label": "手动角焊 巡检明细 F80P2 Mannal Fillet Weld",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_m3npo4p3",
+          "componentName": "SelectField",
+          "label": "检查项  inspection item",
+          "required": true
+        },
+        {
+          "fieldId": "textField_m3npo4p4",
+          "componentName": "TextField",
+          "label": "Actual Reading 实测值",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_m3npo4p5",
+          "componentName": "RadioField",
+          "label": "结果 Results ",
+          "required": true
+        },
+        {
+          "fieldId": "imageField_m3npo4p6",
+          "componentName": "ImageField",
+          "label": "图片上传",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "焊接过程检查 - Structrual-管理1",
+      "type": "view",
+      "uuid": "FORM-41C68D9F0FBD45C8B309AC284E73C1DC2E6C",
+      "fieldCount": 0,
+      "fields": []
+    },
+    {
+      "name": "工作记录表 油缸 - Job Log Cylinder_复制",
+      "type": "process",
+      "uuid": "FORM-044916A4D90A4EE2A7A0CC34D07C1C26GVY7",
+      "fieldCount": 37,
+      "fields": [
+        {
+          "fieldId": "associationFormField_lww2xvou",
+          "componentName": "AssociationFormField",
+          "label": "QA/QC 号",
+          "required": false,
+          "assoc": {
+            "targetFormUuid": "FORM-3E487B9448A54F6BB84333681077A00CFU97",
+            "targetFormTitle": "ITP - Job Planning Cylinder - 油缸",
+            "targetAppType": "APP_P1H1V27YBP2IY762JYHQ",
+            "targetAppName": "Aquilla PRS QC ",
+            "mainFieldLabel": "QA/QC 序号"
+          }
+        },
+        {
+          "fieldId": "textField_lww4tfk1",
+          "componentName": "TextField",
+          "label": "QA/QC 号",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_lw8ghtdb",
+          "componentName": "TextareaField",
+          "label": "ITP 描述 Description",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_lw313rt8",
+          "componentName": "SelectField",
+          "label": "监理 Inspector/Auditor",
+          "required": false
+        },
+        {
+          "fieldId": "dateField_lw31ztq8",
+          "componentName": "DateField",
+          "label": "检测时间 Inspection Commence",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lw8fwxer",
+          "componentName": "TextField",
+          "label": "公件号 Part #",
+          "required": false
+        },
+        {
+          "fieldId": "textField_lw8fwxes",
+          "componentName": "TextField",
+          "label": "其他跟踪号 请注明 Other Traceability #",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lwr65zju",
+          "componentName": "MultiSelectField",
+          "label": "Nepean Longwall审查后复审 Review after NL inspection",
+          "required": false
+        },
+        {
+          "fieldId": "selectField_lw31ztqo",
+          "componentName": "SelectField",
+          "label": "车间 Workshop",
+          "required": false
+        },
+        {
+          "fieldId": "multiSelectField_lw33d6ep",
+          "componentName": "MultiSelectField",
+          "label": "工件 Component",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_lw33d6eq",
+          "componentName": "TextareaField",
+          "label": "检测叙述 Inspection Description",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_mfxhghv0",
+          "componentName": "TextareaField",
+          "label": "检测叙述 翻译后",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_lw33d6er",
+          "componentName": "TextareaField",
+          "label": "建议 Recommendation",
+          "required": false
+        },
+        {
+          "fieldId": "textareaField_mfxhghv1",
+          "componentName": "TextareaField",
+          "label": "建议 翻译后",
+          "required": false
+        },
+        {
+          "fieldId": "imageField_lw33d6ew",
+          "componentName": "ImageField",
+          "label": "图片1 Image 1",
+          "required": false
+        },
+        {
+          "fieldId": "imageField_mfs6rivy",
+          "componentName": "ImageField",
+          "label": "图片1（Image1 OSS）",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_lw33d6f1",
+          "componentName": "RadioField",
+          "label": "结果",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_lw38onda",
+          "componentName": "RadioField",
+          "label": "审批状态",
+          "required": false
+        },
+        {
+          "fieldId": "radioField_lw951yr8",
+          "componentName": "RadioField",
+          "label": "整改结果  Rectification Results",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3m3",
+          "componentName": "TextField",
+          "label": "1",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mb",
+          "componentName": "TextField",
+          "label": "2",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mc",
+          "componentName": "TextField",
+          "label": "3",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3md",
+          "componentName": "TextField",
+          "label": "4",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3me",
+          "componentName": "TextField",
+          "label": "5",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3n3",
+          "componentName": "TextField",
+          "label": "6",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mf",
+          "componentName": "TextField",
+          "label": "7",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mg",
+          "componentName": "TextField",
+          "label": "8",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mi",
+          "componentName": "TextField",
+          "label": "9",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mk",
+          "componentName": "TextField",
+          "label": "10",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mm",
+          "componentName": "TextField",
+          "label": "11",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mo",
+          "componentName": "TextField",
+          "label": "12",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mq",
+          "componentName": "TextField",
+          "label": "13",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mt",
+          "componentName": "TextField",
+          "label": "14",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mv",
+          "componentName": "TextField",
+          "label": "15",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mx",
+          "componentName": "TextField",
+          "label": "16",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3mz",
+          "componentName": "TextField",
+          "label": "17",
+          "required": false
+        },
+        {
+          "fieldId": "textField_m7bcx3n1",
+          "componentName": "TextField",
+          "label": "18",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "修改",
+      "type": "receipt",
+      "uuid": "FORM-5B62365001634F6182ABFBD5411958554LVY",
+      "fieldCount": 2,
+      "fields": [
+        {
+          "fieldId": "textField_mkb98pnk",
+          "componentName": "TextField",
+          "label": "QA",
+          "required": false
+        },
+        {
+          "fieldId": "textField_mkb98pnl",
+          "componentName": "TextField",
+          "label": "formInsid",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "crossRefs": [
+    {
+      "fromUuid": "FORM-41E863203E844DF08581B878520CE1F55MQG",
+      "fromName": "工作记录表 结构 - Job Log Structrual",
+      "viaField": "QA/QC号",
+      "toUuid": "FORM-4212629B53284E5CB6629BFD442C4612AH1W",
+      "toTitle": "ITP - Job Planning Structrual",
+      "crossApp": false
+    },
+    {
+      "fromUuid": "FORM-5A16C94269B142AB9C5D374A99A4631EHRQ6",
+      "fromName": "工作记录表 油缸 - Job Log Cylinder",
+      "viaField": "QA/QC 号",
+      "toUuid": "FORM-3E487B9448A54F6BB84333681077A00CFU97",
+      "toTitle": "ITP - Job Planning Cylinder - 油缸",
+      "crossApp": false
+    },
+    {
+      "fromUuid": "FORM-A3C9FAEE18E540AE9A288117BF00FA68N83T",
+      "fromName": "工作记录表 油缸 - Job Log Cylinder_复制测试",
+      "viaField": "QA/QC 号",
+      "toUuid": "FORM-3E487B9448A54F6BB84333681077A00CFU97",
+      "toTitle": "ITP - Job Planning Cylinder - 油缸",
+      "crossApp": false
+    },
+    {
+      "fromUuid": "FORM-044916A4D90A4EE2A7A0CC34D07C1C26GVY7",
+      "fromName": "工作记录表 油缸 - Job Log Cylinder_复制",
+      "viaField": "QA/QC 号",
+      "toUuid": "FORM-3E487B9448A54F6BB84333681077A00CFU97",
+      "toTitle": "ITP - Job Planning Cylinder - 油缸",
+      "crossApp": false
+    }
+  ],
+  "dataFlows": [
+    {
+      "fromUuid": "FORM-41E863203E844DF08581B878520CE1F55MQG",
+      "fromName": "工作记录表 结构 - Job Log Structrual",
+      "viaField": "QA/QC号",
+      "srcField": "serialNumberField_lww1gq0h",
+      "srcType": "SerialNumberField",
+      "tgtField": "textField_lww4o57z",
+      "tgtType": "TextField"
+    },
+    {
+      "fromUuid": "FORM-5A16C94269B142AB9C5D374A99A4631EHRQ6",
+      "fromName": "工作记录表 油缸 - Job Log Cylinder",
+      "viaField": "QA/QC 号",
+      "srcField": "serialNumberField_lww1mc06",
+      "srcType": "SerialNumberField",
+      "tgtField": "textField_lww4tfk1",
+      "tgtType": "TextField"
+    },
+    {
+      "fromUuid": "FORM-A3C9FAEE18E540AE9A288117BF00FA68N83T",
+      "fromName": "工作记录表 油缸 - Job Log Cylinder_复制测试",
+      "viaField": "QA/QC 号",
+      "srcField": "serialNumberField_lww1mc06",
+      "srcType": "SerialNumberField",
+      "tgtField": "textField_lww4tfk1",
+      "tgtType": "TextField"
+    },
+    {
+      "fromUuid": "FORM-044916A4D90A4EE2A7A0CC34D07C1C26GVY7",
+      "fromName": "工作记录表 油缸 - Job Log Cylinder_复制",
+      "viaField": "QA/QC 号",
+      "srcField": "serialNumberField_lww1mc06",
+      "srcType": "SerialNumberField",
+      "tgtField": "textField_lww4tfk1",
+      "tgtType": "TextField"
+    }
+  ]
+}

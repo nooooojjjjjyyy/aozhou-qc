@@ -1,0 +1,248 @@
+{
+  "app": "APP_P1H1V27YBP2IY762JYHQ",
+  "topLevel": [
+    {
+      "type": "SYSTEM",
+      "title": "待我处理",
+      "navUuid": "NAV-SYSTEM-RUNNING-UUID",
+      "formUuid": null,
+      "formType": "",
+      "formStatus": null,
+      "children": []
+    },
+    {
+      "type": "SYSTEM",
+      "title": "我已处理",
+      "navUuid": "NAV-SYSTEM-DONE-UUID",
+      "formUuid": null,
+      "formType": "",
+      "formStatus": null,
+      "children": []
+    },
+    {
+      "type": "SYSTEM",
+      "title": "我创建的",
+      "navUuid": "NAV-SYSTEM-FROM-ME-UUID",
+      "formUuid": null,
+      "formType": "",
+      "formStatus": null,
+      "children": []
+    },
+    {
+      "type": "SYSTEM",
+      "title": "抄送我的",
+      "navUuid": "NAV-SYSTEM-NOTIFY-ME-UUID",
+      "formUuid": null,
+      "formType": "",
+      "formStatus": null,
+      "children": []
+    },
+    {
+      "type": "PAGE",
+      "title": "主页",
+      "navUuid": "FORM-F016FDA0CA2D4334AF1305861FFFAAFD514C",
+      "formUuid": "FORM-F016FDA0CA2D4334AF1305861FFFAAFD514C",
+      "formType": "display",
+      "formStatus": "ONLINE",
+      "children": []
+    },
+    {
+      "type": "NAV",
+      "title": "项目用",
+      "navUuid": "NAV-49866OC1FQ1L9WT69RP4R5XU22WU2T2R013WL0",
+      "formUuid": null,
+      "formType": "",
+      "formStatus": null,
+      "children": [
+        {
+          "title": "ITP - Job Planning Structrual",
+          "formUuid": "FORM-4212629B53284E5CB6629BFD442C4612AH1W",
+          "formType": "process",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "ITP - Job Planning Cylinder - 油缸",
+          "formUuid": "FORM-3E487B9448A54F6BB84333681077A00CFU97",
+          "formType": "process",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "工作记录表 结构 - Job Log Structrual",
+          "formUuid": "FORM-41E863203E844DF08581B878520CE1F55MQG",
+          "formType": "process",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "工作记录表 油缸 - Job Log Cylinder",
+          "formUuid": "FORM-5A16C94269B142AB9C5D374A99A4631EHRQ6",
+          "formType": "process",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "合并表 结构 Combine Table Structrual",
+          "formUuid": "FORM-2B79431C1A1845079A1C60943D7DE47DDIM1",
+          "formType": "manage",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "合并表 油缸 Combined summary Cylinder",
+          "formUuid": "FORM-21174B2F8599454394C9C79347F3D0EDBI0J",
+          "formType": "view",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "项目监理",
+          "formUuid": "FORM-3601FB0E82F94F97B29B742F9239F752LEZ7",
+          "formType": "receipt",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "车间",
+          "formUuid": "FORM-6E7C58E7A3924421B5065EC883CE0940JVCF",
+          "formType": "receipt",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "组件",
+          "formUuid": "FORM-9056B2F724B840189AEDAA7E5C627CBEN46T",
+          "formType": "receipt",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "车间组件联动",
+          "formUuid": "FORM-F74EA2FB898D49E7A433DA8217FC7B2CX69C",
+          "formType": "receipt",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "结构明细表纵列",
+          "formUuid": "FORM-5E7DCFD1A7714653AB83C006D921ECCFV4BV",
+          "formType": "receipt",
+          "formStatus": "ONLINE"
+        }
+      ]
+    },
+    {
+      "type": "NAV",
+      "title": "公开访问页面",
+      "navUuid": "NAV-Q4766J81GC7ZW2DZA3ID9CBXUITG35G112ZFM3",
+      "formUuid": null,
+      "formType": "",
+      "formStatus": null,
+      "children": [
+        {
+          "title": "Job Log Structrual",
+          "formUuid": "FORM-EC96C84FA2544A78931664A8D8722FDED9JY",
+          "formType": "display",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "Job Log Cylinder",
+          "formUuid": "FORM-64EFCF8BF23D4D26823DE6BB2421B00E5DKH",
+          "formType": "display",
+          "formStatus": "ONLINE"
+        }
+      ]
+    },
+    {
+      "type": "NAV",
+      "title": "回收站",
+      "navUuid": "NAV-O8B66M717H1ZJLV8DMYUS6RMFR9K3XIJ8BSFMB",
+      "formUuid": null,
+      "formType": "",
+      "formStatus": null,
+      "children": [
+        {
+          "title": "Punch List Cylinder",
+          "formUuid": "FORM-1E072C2DE9D24E75BE681DBC16F6FB90DMY8",
+          "formType": "view",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "Punch List Structural",
+          "formUuid": "FORM-378B752C646D41508F3E798B4BF7E619GAS3",
+          "formType": "view",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "焊接过程检查_Cylinder -管理2",
+          "formUuid": "FORM-9FA10FFBC150419BBF6DD54498D820C1W2N5",
+          "formType": "view",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "未命名报表",
+          "formUuid": "REPORT-N8966K91Z0ETDXIX75VAM5CHU2CW2MCWQ6Y7ME",
+          "formType": "report",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "未命名流程表单",
+          "formUuid": "FORM-7A73690221B14CA4BFF3684B6962B51EDPZ1",
+          "formType": "process",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "SnapShot",
+          "formUuid": "DATAV-9PB66IB1FX0XYTA5DOWCN8DJYK2D2AE4J9YCM3",
+          "formType": "datav",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "工作记录表 油缸 - Job Log Cylinder_复制测试",
+          "formUuid": "FORM-A3C9FAEE18E540AE9A288117BF00FA68N83T",
+          "formType": "process",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "Structrual 结构 焊接过程检查- ",
+          "formUuid": "FORM-A3617399E05C4C2AB6202D67865AD8E8HARF",
+          "formType": "view",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "焊接过程检查_Cylinder ",
+          "formUuid": "FORM-22BD6FBD40D04AEEA89204530D3FA9985408",
+          "formType": "receipt",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "Cylinder -油缸 焊接过程检查",
+          "formUuid": "FORM-D9E66B857B3043C09D8DCA4381628EABY3CC",
+          "formType": "view",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "焊接过程检查 - Structrual",
+          "formUuid": "FORM-F0BDFD12547E4A6A8D1708E3092AD7C04OKO",
+          "formType": "receipt",
+          "formStatus": "ONLINE"
+        },
+        {
+          "title": "焊接过程检查 - Structrual-管理1",
+          "formUuid": "FORM-41C68D9F0FBD45C8B309AC284E73C1DC2E6C",
+          "formType": "view",
+          "formStatus": "ONLINE"
+        }
+      ]
+    },
+    {
+      "type": "PAGE",
+      "title": "工作记录表 油缸 - Job Log Cylinder_复制",
+      "navUuid": "FORM-044916A4D90A4EE2A7A0CC34D07C1C26GVY7",
+      "formUuid": "FORM-044916A4D90A4EE2A7A0CC34D07C1C26GVY7",
+      "formType": "process",
+      "formStatus": "ONLINE",
+      "children": []
+    },
+    {
+      "type": "PAGE",
+      "title": "修改",
+      "navUuid": "FORM-5B62365001634F6182ABFBD5411958554LVY",
+      "formUuid": "FORM-5B62365001634F6182ABFBD5411958554LVY",
+      "formType": "receipt",
+      "formStatus": "ONLINE",
+      "children": []
+    }
+  ]
+}
